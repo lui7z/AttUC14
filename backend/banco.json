@@ -1,0 +1,16 @@
+{
+    "servicos": [
+        {
+            "id": 1,
+            "nome": "Rebiboca da Parafuseta",
+            "descricao": "Tá Ruim",
+            "valor": 20.00
+        },
+        {
+            "id": 2,
+            "nome": "Instalacao de Rede",
+            "descricao": "Configuracao de roteadores e pontos de rede",
+            "valor": 120.00
+        }
+    ]
+}
